@@ -1,0 +1,14 @@
+=== CFI Pass: Address-Taken Functions ===
+  f_0000
+  f_0001
+Total: 2
+=== CFI Pass: Indirect Call Sites ===
+  in function main
+Total: 1
+=== CFI Pass: Targets per Type ===
+  type: i32 (i32)
+    f_0000
+    f_0001
+=== CFI Pass: Allowed Targets per Call Site ===
+  in main: 2 allowed target(s)
+SITE,main,2

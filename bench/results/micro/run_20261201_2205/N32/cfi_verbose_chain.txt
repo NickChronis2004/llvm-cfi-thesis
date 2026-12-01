@@ -1,0 +1,74 @@
+=== CFI Pass: Address-Taken Functions ===
+  f_0000
+  f_0001
+  f_0002
+  f_0003
+  f_0004
+  f_0005
+  f_0006
+  f_0007
+  f_0008
+  f_0009
+  f_0010
+  f_0011
+  f_0012
+  f_0013
+  f_0014
+  f_0015
+  f_0016
+  f_0017
+  f_0018
+  f_0019
+  f_0020
+  f_0021
+  f_0022
+  f_0023
+  f_0024
+  f_0025
+  f_0026
+  f_0027
+  f_0028
+  f_0029
+  f_0030
+  f_0031
+Total: 32
+=== CFI Pass: Indirect Call Sites ===
+  in function main
+Total: 1
+=== CFI Pass: Targets per Type ===
+  type: i32 (i32)
+    f_0000
+    f_0001
+    f_0002
+    f_0003
+    f_0004
+    f_0005
+    f_0006
+    f_0007
+    f_0008
+    f_0009
+    f_0010
+    f_0011
+    f_0012
+    f_0013
+    f_0014
+    f_0015
+    f_0016
+    f_0017
+    f_0018
+    f_0019
+    f_0020
+    f_0021
+    f_0022
+    f_0023
+    f_0024
+    f_0025
+    f_0026
+    f_0027
+    f_0028
+    f_0029
+    f_0030
+    f_0031
+=== CFI Pass: Allowed Targets per Call Site ===
+  in main: 32 allowed target(s)
+SITE,main,32

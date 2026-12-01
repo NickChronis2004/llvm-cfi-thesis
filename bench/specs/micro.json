@@ -1,0 +1,11 @@
+{
+  "name": "micro",
+  "bindir": "micro/out/N8",
+  "binprefix": "micro",
+  "workloads": {
+    "first": ["20000000", "first"],
+    "mid":   ["20000000", "mid"],
+    "last":  ["20000000", "last"],
+    "rand":  ["20000000", "rand"]
+  }
+}
